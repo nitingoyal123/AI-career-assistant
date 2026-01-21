@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-multipart
+pydantic
+pydantic-settings
+langchain
+langgraph
+langchain-groq
+langchain-text-splitters
+PyPDF2
