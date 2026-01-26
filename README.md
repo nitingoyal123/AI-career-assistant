@@ -47,7 +47,7 @@ uvicorn main:app --reload
 
 ### 🚀 Frontend Setup (React JS)
 
-#### 2. Run the following Commands
+#### 1. Run the following Commands
 ```bash
 cd frontend
 npm install
