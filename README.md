@@ -45,7 +45,7 @@ pip install -r requirements.txt
 uvicorn main:app --reload
 ```
 
-### 🚀 Frontend Setup (Python)
+### 🚀 Frontend Setup (React JS)
 
 #### 2. Run the following Commands
 ```bash
